@@ -1,0 +1,132 @@
+%% !TeX TS-program = lualatex
+% !TeX TS-program = xelatex
+% !BIB TS-program = biber
+% !TeX encoding = UTF-8
+% !TeX spellcheck = en_US
+% !TeX root = resumee.tex
+
+%* --------------------------------------------------------------------------------	*
+%* "THE BEER-WARE LICENSE" (Revision 42):															*
+%* <weigner.thomas@gmail.com> wrote this file. As long as you retain this notice		*
+%* you can do whatever you want with this stuff. If we meet some day, and you think	*
+%* this stuff is worth it, you can buy me a beer in return.   Thomas Weigner			*
+%* --------------------------------------------------------------------------------	*
+
+
+%---load header
+\input{header.tex}
+
+%customize entries left, center and right
+\lhead{}
+\chead{{\large Human Person $\cdot$ \textcolor{sectcol}{\large \textbf{digitale.poast@gbringtallenwas.at}}  $\cdot$ +43 666 1234567}}
+\rhead{}
+
+
+%============================================================================%
+%	DOCUMENT CONTENT
+%============================================================================%
+\begin{document}
+%use our custom fancy header definitions
+\pagestyle{fancy}
+
+%---------------------------------------------------------------------------------------
+%	TITLE HEADLINE
+%----------------------------------------------------------------------------------------
+\vspace{-20.55pt}
+
+% use this for multiple words like working titles etc.
+%\hspace{-0.25\linewidth}\colorbox{bgcol}{\makebox[1.5\linewidth][c]{\hspace{46pt}\HUGE{\textcolor{white}{\textsc{Jan Küster}} } \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}} \parbox[b]{5cm}{   \large{ \textcolor{white}{{IT Consultant}}}\\
+% \large{ \textcolor{white}{{Resume}}}}
+%}}
+
+% use this for single words, e.g. CV or RESUME etc.
+%\hspace{-0.25\linewidth}\colorbox{bgcol}{\makebox[1.5\linewidth][c]{\HUGE{\textcolor{white}{\textsc{Thomas Weigner}} } \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}} \HUGE{\textcolor{white}{\textsc{Resume}} } }}
+
+
+\hspace{-0.25\linewidth}\colorbox{bgcol}{\makebox[1.5\linewidth][c]{\HUGE{\textcolor{white}{\textsc{Human Person}} } \textcolor{sectcol}{\rule[-1mm]{1mm}{0.9cm}}}}
+
+
+%----------------------------------------------------------------------------------------
+%	HEADER IMAGE
+%----------------------------------------------------------------------------------------
+\begin{figure}[H]
+\begin{flushright}
+	\vspace{0.6cm}
+	\includegraphics[trim= 0cm 0cm 0cm 0cm,clip,width=0.25\linewidth]{portrait.jpg}	%trimming relative to image size!
+\end{flushright}
+\end{figure}
+
+%---------------------------------------------------------------------------------------
+%	QR CODE (optional)
+%----------------------------------------------------------------------------------------
+%\vspace{-136pt}
+%\hspace{0.75\linewidth}
+%%\includegraphics[width=103pt]{qrcode}
+%\normalsize
+%\vspace{88pt}
+
+%---------------------------------------------------------------------------------------
+%	META SECTION
+%----------------------------------------------------------------------------------------
+
+\vspace{-6cm}
+
+\cvsection{Summary:}\\
+\vspace{10mm}
+\begin{tabular*}{1\textwidth}{p{13cm}  p{7cm}}
+	I am a person deeply interested in world and a dire need of an job... &
+\end{tabular*}
+
+\vspace{-7mm}
+\metasection{Skills:}{Ich mache alles \vspace{2mm}} %radiation protection, cryogenic applications,
+\metasection{Loves:}{Stuff}
+\vspace{-1mm}
+
+%---------------------------------------------------------------------------------------
+%	SUMMARAY (optional)
+%----------------------------------------------------------------------------------------
+
+%\cvsection{Summary}\\
+%I am....
+%\vspace{0.1cm}
+
+%============================================================================%
+%
+%	CV SECTIONS AND EVENTS (MAIN CONTENT)
+%
+%============================================================================%
+
+%---------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%--------------------------------------------------------------------------------------
+\cvsection{Education}
+
+\cvevent{2021 - 2026}{PhD. Fancy Stuff}{Villa Kunterbunt}{Thesis: "Cool Science".}
+
+%---------------------------------------------------------------------------------------
+%	EXPERIENCE
+%----------------------------------------------------------------------------------------
+\cvsection{Experience}
+
+\cvevent{since 2022}{Schabernack}{The Streets}{Volunteering to play tricks on people.|Leading teams of up to 8 people for on-site trick or treating.}
+
+%---------------------------------------------------------------------------------------
+%	CONFERENCES
+%----------------------------------------------------------------------------------------
+\cvsection{Events}\\
+	\cveventOne{October 2025}{Stein!!!}{The Alps, Austria}{Random Rock fell down}
+
+%---------------------------------------------------------------------------------------
+%	PUBLICAIONS
+%----------------------------------------------------------------------------------------
+\cvsection{Publications}\\
+\vspace{-5mm}
+\setlength{\bibitemsep}{1.7\itemsep}
+\AtNextBibliography{\small}
+\nocite{*}
+\printbibliography[heading=none]
+
+%============================================================================%
+%	DOCUMENT END
+%============================================================================%
+\end{document}
